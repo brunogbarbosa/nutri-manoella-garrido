@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One original, unretouched photograph across every viewport.
 const heroPortrait = {
   src: "/images/manoella-hero.jpg",
-  alt: "Retrato de Manoella Garrido sorrindo, de blusa branca, segurando um notebook em estúdio",
+  alt: "Retrato de Manoella Garrido sorrindo, de blusa branca, em estúdio de fundo claro",
 };
 
 export function Hero() {
